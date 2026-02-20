@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --padding: 2rem;
+  --margin: 1rem 0;
+
+  --borderRadius: 10px;
+  --fontSize: 1rem;
+
+  --primary-color: #ffffff;
+  --primaryBackgroundColor: #7d7d85;
+
+  --btnHoverColor: gray;
+  --btnHoverBackgroundColor: black;
+}
+
+/* =====Form Page ===== */
+.personal-details-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ====== Form Card ======= */
+.card {
+  width: 100%;
+  max-width: 500px;
+  padding: var(--padding);
+  border-radius: var(--borderRadius);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* ====== Headings ====== */
+.title {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+
+/* ====== Input ====== */
+.form-control {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #cccccc;
+}
+
+/* ======= Country ===== */
+.country-dropdwon {
+  width: 100%;
+  padding: 10px 0;
+}
+
+/* ====== Gender ======  */
+.gender-radio {
+  padding: 10px 0;
+}
+
+/* ====== Hobbbies =======  */
+
+.hobbies {
+  padding: 10px 0;
+}
+
+/* ====== Buttons ======= */
+.btn {
+  margin: var(--margin);
+  padding: 10px 15px;
+  border-radius: var(--borderRadius);
+  border: none;
+  font-size: var(--fontSize);
+  background-color: var(--primaryBackgroundColor);
+  color: var(--primary-color);
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: var(--btnHoverBackgroundColor);
+  color: var(--btnHoverColor);
+}
+
+
+/* ===== Display Section ===== */
+
+.display-page {
+  margin-top: 40px;
+}
+
+.result-card {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Individual Result Rows */
+
+.result {
+  padding: 10px 12px;
+  margin: 10px 0;
+  background-color: #f4f6f9;
+  border-left: 4px solid #7d7d85;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: 0.3s ease;
+}
+
+.result:hover {
+  background-color: #e9edf3;
+  transform: translateX(3px);
+}

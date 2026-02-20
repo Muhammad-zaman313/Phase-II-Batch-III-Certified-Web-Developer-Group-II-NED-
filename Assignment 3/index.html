@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>personal Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <section class="personal-details-page">
+    <div class="card">
+      <form action="" id="userForm">
+        <h2 class="title">Personal Details</h2>
+        <!-- ====== User Name ======= -->
+        <div class="name">
+          <label for="name">Name:</label>
+          <input type="text" name="name" id="username" class="form-control" required />
+        </div>
+
+        <!-- ====== Country ======  -->
+        <div class="country-dropdown">
+          <label for="country">Country:</label>
+          <select name="countries" id="countries" class="form-control" required>
+            <option value="">-- Select Country --</option>
+            <option value="afghanistan">Afghanistan</option>
+            <option value="albania">Albania</option>
+            <option value="algeria">Algeria</option>
+            <option value="argentina">Argentina</option>
+            <option value="australia">Australia</option>
+            <option value="austria">Austria</option>
+            <option value="bangladesh">Bangladesh</option>
+            <option value="belgium">Belgium</option>
+            <option value="brazil">Brazil</option>
+            <option value="canada">Canada</option>
+            <option value="china">China</option>
+            <option value="denmark">Denmark</option>
+            <option value="egypt">Egypt</option>
+            <option value="finland">Finland</option>
+            <option value="france">France</option>
+            <option value="germany">Germany</option>
+            <option value="greece">Greece</option>
+            <option value="india">India</option>
+            <option value="indonesia">Indonesia</option>
+            <option value="iran">Iran</option>
+            <option value="iraq">Iraq</option>
+            <option value="ireland">Ireland</option>
+            <option value="italy">Italy</option>
+            <option value="japan">Japan</option>
+            <option value="kenya">Kenya</option>
+            <option value="malaysia">Malaysia</option>
+            <option value="mexico">Mexico</option>
+            <option value="nepal">Nepal</option>
+            <option value="netherlands">Netherlands</option>
+            <option value="newzealand">New Zealand</option>
+            <option value="nigeria">Nigeria</option>
+            <option value="norway">Norway</option>
+            <option value="pakistan">Pakistan</option>
+            <option value="philippines">Philippines</option>
+            <option value="qatar">Qatar</option>
+            <option value="russia">Russia</option>
+            <option value="saudiarabia">Saudi Arabia</option>
+            <option value="singapore">Singapore</option>
+            <option value="southafrica">South Africa</option>
+            <option value="southkorea">South Korea</option>
+            <option value="spain">Spain</option>
+            <option value="srilanka">Sri Lanka</option>
+            <option value="sweden">Sweden</option>
+            <option value="switzerland">Switzerland</option>
+            <option value="thailand">Thailand</option>
+            <option value="turkey">Turkey</option>
+            <option value="uae">United Arab Emirates</option>
+            <option value="uk">United Kingdom</option>
+            <option value="usa">United States</option>
+            <option value="vietnam">Vietnam</option>
+          </select>
+        </div>
+
+        <!-- ====== Gender ====== -->
+        <div class="gender-radio">
+          <label for="gender">Gender:</label>
+          <br>
+          <label for="gender">Male</label>
+          <input type="radio" name="gender" id="male" value="male" checked />
+
+          <label for="female">Female</label>
+          <input type="radio" name="gender" id="female" value="female" />
+        </div>
+        <!--  ====== Hobbies ====== -->
+        <div class="hobbies"> 
+          <label for="hobbies">Hobbies:</label>
+          <br>
+          <label for="drawing">Drawing</label>
+          <input type="checkbox" name="hobbies" value="drawing"  />
+
+          <label for="painting">Painting</label>
+          <input type="checkbox" name="hobbies" value="Painting"  />
+
+          <label for="coding">Coding</label>
+          <input type="checkbox" name="hobbies" value="coding"  />
+        </div>
+        <!-- ====== Submit Button ====== -->
+        <div class="Button">
+          <button type="submit" class="btn">Submit</button>
+        </div>
+      </form>
+      
+    </div>
+  </section>
+
+  <!-- ====== Display Form ====== -->
+<section class="display-page">
+  <div class="card result-card">
+
+    <h2 id="main-title" class="title"></h2>
+
+    <p id="name1" class="result"></p>
+    <p id="country1" class="result"></p>
+    <p id="gender1" class="result"></p>
+    <p id="hobbies1" class="result"></p>
+
+  </div>
+</section>
+  <script src="script.js"></script>
+</body>
+
+</html>
